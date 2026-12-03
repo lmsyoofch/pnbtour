@@ -102,3 +102,5 @@ footer { padding-bottom: 30px; }
 
 /* The navigation stays in the document below the header branding. */
 header nav { position:static !important; inset:auto !important; transform:none !important; border-radius:0 !important; box-shadow:none !important; width:100% !important; }
+
+.tour-updates{margin:24px 0}.tour-updates .button{margin:0 8px 10px 0;font:inherit;cursor:pointer;border:0}.tour-updates .eyebrow{margin-bottom:14px}#cityGuide details{margin:18px 0}#cityGuide summary{cursor:pointer;line-height:1.5}#cityGuide li{margin:10px 0}
