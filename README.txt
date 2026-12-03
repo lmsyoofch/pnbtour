@@ -1,1 +1,3 @@
-Replace all THREE files in your GitHub repository: index.html, style.css and app.js. Commit them together and allow Vercel to deploy. Keep photos.js and all existing images unchanged. This update includes the giveaway conditions, tabs below the header and return-to-top behaviour on refresh. Cache version tags in index.html request the updated CSS and JavaScript. Refresh keeps the selected tab but starts at the header. Tab clicks also start at the header. In-page event and map links still scroll to their targets.
+Singapore update, 3 December 2026
+
+Upload index.html, app.js, style.css and the three singapore-*.jpeg images to your existing GitHub website folder and commit. Keep all existing website images. This is an update package, not a complete standalone website. Includes previous navigation and giveaway fixes.
