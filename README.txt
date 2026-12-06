@@ -1,2 +1,2 @@
-4 December 2026: Singapore Love Declassified update
-Replace index.html, app.js and all three singapore-*.jpeg images in your existing GitHub website folder and commit. Other included files contain previous updates. Keep all existing website assets. This is an update package, not a standalone site.
+6 December 2026: Shanghai postponed
+Replace index.html and app.js and add shanghai-postponement.jpeg in your existing GitHub website folder, then commit. Other included files retain prior updates. Keep existing images. Singapore remains upcoming; Shanghai is postponed with automatic full refunds expected within seven working days per the organiser.
