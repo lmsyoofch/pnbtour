@@ -1,2 +1,2 @@
-6 December 2026: Shanghai postponed
-Replace index.html and app.js and add shanghai-postponement.jpeg in your existing GitHub website folder, then commit. Other included files retain prior updates. Keep existing images. Singapore remains upcoming; Shanghai is postponed with automatic full refunds expected within seven working days per the organiser.
+8 December 2026: Hong Kong fanmeeting added
+Replace index.html and app.js and add hong-kong-event.jpeg and hong-kong-announcement.jpeg to your existing GitHub website folder, then commit. Keep existing images. Other included files retain previous updates. This is an update package, not a standalone website.
